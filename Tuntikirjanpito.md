@@ -2,7 +2,8 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 
 # 1. Viikko
 ### Samu
-
+* 16.00 - 19.00
+ * Group-entiteetin validointi ja testien kirjoitus. Membership-controllerin luominen ja osa metodeista.
 
 ### Kristian
 
