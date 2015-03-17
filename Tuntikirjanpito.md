@@ -9,10 +9,12 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 
 ### Kristian
 
-
 ##### 16.3.2015
 * 16.00 - 19.00
  * Sessioden luomista, kirjautumisen aloittelemista, login-viewin luominen, testien kirjoittamista.
+##### 16.3.2015
+* 19.00 - 23.00
+ * Kirjautumiselle toiminnallisuus ja testit. Näkymien ja kontrollerien päivitys.
 
 # 2. Viikko
 # 3. Viikko
