@@ -17,6 +17,10 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 * 19.00 - 23.00
  * Kirjautumiselle toiminnallisuus ja testit. Näkymien ja kontrollerien päivitys.
 
+##### 17.3.2015
+* 15.00 - 18.30
+ * Kirjautumisen korjailua. Code Climate -raportti. Assignmentin liittäminen käyttäjään. 
+
 # 2. Viikko
 # 3. Viikko
 # 4. Viikko
