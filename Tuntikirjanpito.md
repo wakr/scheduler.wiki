@@ -21,6 +21,14 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 * 15.00 - 18.30
  * Kirjautumisen korjailua. Code Climate -raportti. Assignmentin liittäminen käyttäjään. 
 
+##### 20.3.2015
+* 16.00 - 19.00
+ * Assignmenttien korjailua & assignmentin tekijän tietokantayhteydet
+
+##### 25.3.2015
+* 18.00 - 23.00
+ * Uudet testit kontrollereille ja modeleille. Näkymän puhdistamista ja kirjautumisen tekeminen pakolliseksi
+
 # 2. Viikko
 # 3. Viikko
 # 4. Viikko
