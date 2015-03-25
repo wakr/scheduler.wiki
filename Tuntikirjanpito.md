@@ -25,11 +25,15 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 * 16.00 - 19.00
  * Assignmenttien korjailua & assignmentin tekijän tietokantayhteydet
 
+# 2. Viikko
+### Samu
+ 
+### Kristian
+
 ##### 25.3.2015
 * 18.00 - 23.00
  * Uudet testit kontrollereille ja modeleille. Näkymän puhdistamista ja kirjautumisen tekeminen pakolliseksi
 
-# 2. Viikko
 # 3. Viikko
 # 4. Viikko
 # 5. Viikko
