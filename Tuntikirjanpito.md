@@ -7,6 +7,16 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 * 16.00 - 19.00
  * Group-entiteetin validointi ja testien kirjoitus. Membership-controllerin luominen ja osa metodeista.
 
+##### 17.3.2015
+* 16.00 - 18.00
+ * Käyttäjä ei voi liittyä kahdesti samaan ryhmään.
+
+##### 20.3.2015
+* 16.00 - 19.00
+ * Testejä kontrollereille ja näkymien parantelua.
+
+
+
 ### Kristian
 
 ##### 16.3.2015
