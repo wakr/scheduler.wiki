@@ -37,7 +37,14 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 
 # 2. Viikko
 ### Samu
- 
+
+#### 26.3.2015
+ * 21-22.30
+  * Assignment controlleri näyttää vain curren_user:in ryhmiin kuuluvat. Ratkaisu ei ole tyydyttävä, mutta kohti parempaa.
+
+#### 27.3.2015
+ * 12.30 -15.00
+  * Routing testausta. Welcome-page, joka näytetään kirjautumisen jälkeen.
 ### Kristian
 
 ##### 25.3.2015
