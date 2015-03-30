@@ -52,6 +52,15 @@ Päivittäinen tuntikirjanpito ~Will be updated~
  * Uudet testit kontrollereille ja modeleille. Näkymän puhdistamista ja kirjautumisen tekeminen pakolliseksi
 
 # 3. Viikko
+### Samu
+
+### Kristian
+##### 30.3.2015
+* 08.00 - 12.00
+  * Toiminnallisuus uusien käyttäjien lisäämiseksi assignmenttiin
+
+
+
 # 4. Viikko
 # 5. Viikko
 # 6. Viikko
