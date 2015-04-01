@@ -54,6 +54,9 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 
 # 3. Viikko
 ### Samu
+##### 31.3.2015
+ * 16-18.00
+  * Membership-controllerin testaus ja muokkaaminen.
 
 ### Kristian
 ##### 30.3.2015
