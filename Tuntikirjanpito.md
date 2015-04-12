@@ -63,7 +63,17 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 * 08.00 - 12.00
   * Toiminnallisuus uusien käyttäjien lisäämiseksi assignmenttiin
 
+##### 31.3.2015
+* 18.00 - 20.00
+ * Testien parantelua
 
+##### 2.4.2015
+* 16.00 - 20.00
+ * Testikattavuutta ylös
+
+##### 4.4.2015
+ * 20.00 - 21.00
+  * Bootstrap
 
 # 4. Viikko
 # 5. Viikko
