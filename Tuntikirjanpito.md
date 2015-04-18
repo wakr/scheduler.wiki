@@ -77,4 +77,12 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 
 # 4. Viikko
 # 5. Viikko
+
+### Samu
+#### 18.4.2015
+* 9-12.00
+ * Refaktoroin näkymiä ja testejä. Kirjoitin dokumentaatiota.
+
+### Kristian
+
 # 6. Viikko
