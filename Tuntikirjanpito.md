@@ -86,3 +86,10 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 ### Kristian
 
 # 6. Viikko
+
+### Samu
+#### 23.4.2015
+* 16-17.00
+ * Ulkoasua CSS:llä.
+
+### Kristian
