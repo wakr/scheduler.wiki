@@ -76,6 +76,10 @@ Päivittäinen tuntikirjanpito ~Will be updated~
   * Bootstrap
 
 # 4. Viikko
+### Kristian
+##### 10-12.4.2015
+ * 20.00 - 22.00
+  * Bootstrap käyttöön
 # 5. Viikko
 
 ### Samu
@@ -84,6 +88,13 @@ Päivittäinen tuntikirjanpito ~Will be updated~
  * Refaktoroin näkymiä ja testejä. Kirjoitin dokumentaatiota.
 
 ### Kristian
+##### 15.4.2015
+ * 14.00 - 16.00
+  * Bootstrap
+
+##### 16.4.2015
+ * 14.00 - 18.00
+  * Bootstrap + css katselua
 
 # 6. Viikko
 
