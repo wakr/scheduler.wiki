@@ -104,3 +104,20 @@ Päivittäinen tuntikirjanpito ~Will be updated~
  * Ulkoasua CSS:llä.
 
 ### Kristian
+
+# 7. Viikko
+
+### Samu
+#### 27.4.2015
+* 21.30-23.00
+ * Ulkoasua, näkymien refaktorointia.
+
+#### 28.4.2015
+* 10-12.00
+ * Demo-tilaisuus
+
+
+### Kristian
+#### 28.4.2015
+* 10-12.00
+ * Demo-tilaisuus
