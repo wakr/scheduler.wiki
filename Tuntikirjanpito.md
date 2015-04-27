@@ -105,6 +105,14 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 
 ### Kristian
 
+#### 24.4.2015
+ * 18.00 - 20.00
+   * Bugifiksausta & näkymät
+
+#### 25.4.2015
+ * 18.00 - 21.00
+   * Bugit pois & näkymän siistimistä
+
 # 7. Viikko
 
 ### Samu
@@ -118,6 +126,11 @@ Päivittäinen tuntikirjanpito ~Will be updated~
 
 
 ### Kristian
+
+#### 27.4.2015
+ * 18.00 - 23.00 
+   * Bugien etsimistä & näkymätason muutoksia
+
 #### 28.4.2015
 * 10-12.00
  * Demo-tilaisuus
